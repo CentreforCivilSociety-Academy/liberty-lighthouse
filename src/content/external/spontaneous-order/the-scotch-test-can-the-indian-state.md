@@ -1,0 +1,28 @@
+---
+title: 'The Scotch Test: Can the Indian State Be Trusted? '
+original_url: 'https://www.spontaneousorder.in/p/the-scotch-test-can-the-indian-state'
+published_at: '2026-11-26T11:52:21.578Z'
+ingested_at: '2026-11-26T13:15:55.877Z'
+source_hash: c6efb7480e8bdd861498e327e08543f51e86ae9350767abc647f0c8667e9add9
+author: Spontaneous Order
+excerpt: >-
+  With much fanfare, the India-UK Comprehensive Economic and Trade Agreement
+  took effect on 15 July 2026, after years of negotiation.
+---
+With much fanfare, the India-UK Comprehensive Economic and Trade Agreement [took effect](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2284878&reg=48&lang=2) on 15 July 2026, after years of negotiation. As part of the historic deal, the Indian government generously served a [concession](https://www.business.gov.uk/campaign/alive-with-opportunity/the-uk-india-trade-deal/) on British whiskey on a platter, promising to lower the duty from 150% to 75% with immediate effect and to reduce it to 40% in 10 years, partly in exchange for duty-free access to the British consumers to almost all Indian exports to the UK.
+
+Come November, dozens of containers of bulk Scotch imported by Pernod Ricard, Diageo, and Bacardi were [stuck](https://www.reuters.com/world/india/india-holds-pernod-diageo-scotch-shipments-investigators-seek-higher-tariff-2026-11-11/) at Indian ports. The Directorate (we have one for everything) of Revenue *Intelligence* (or lack thereof) decided that bulk Scotch was not whiskey; it was “compound alcohol preparation”. Earlier in the month, officials had [assured](https://www.reuters.com/world/india/india-assures-commitment-lower-scotch-tariffs-india-uk-pact-sources-say-2026-11-02/) the industry that the lower rate would apply, and within weeks importers faced an effective duty of 162.5%, higher than the 150% applied before the deal. Effectively, a sovereign promise made by the Indian state on behalf of the people of India was made redundant by bureaucratic interpretation of what counts as whiskey.
+
+This brings us to the fundamental problem with the Indian state: it’s not that the state is extractive (which is a grave issue in itself); it is that, even after all is said and done, it reserves the right to change its mind, even after others have acted on its words and deeds. The record is long; Parliament has rewritten many laws after the Supreme Court has issued judgments inconvenient to the government, most notably in the Vodafone case.
+
+Then it took us 9 years, two lost cases in international forums against Vodafone and Cairn, and Cairn’s [seizure of assets](https://www.bbc.com/news/business-57742080) before we learnt that taxing foreigners retrospectively is not a good idea if we want to receive their money. Online gaming companies built legal, operational businesses, only to wake up one day in 2023 to a 28% GST applied to the face value of bets placed, and then to games involving real money being banned in 2025. Leaving aside recent examples, Rustom Cavasjee Cooper woke up one morning in 1969 to find that several banks of which he was a shareholder now belonged to the government. We all know the pattern: one government or bureaucrat promises something, or even signs a treaty based on negotiated terms and conditions, only to have it undone days, weeks, months, or years later.
+
+Why does this keep happening? Because the Indian state is *mai-baap*; in exercising its discretionary power, it can do anything to anyone (except get any reforms done) and do so without any accountability. It is a system where officials only have to doubt, and can cripple an enterprise for months with litigation, goods stuck at ports, working capital sucked up, and, if nothing else, demanding whether the place of birth on your passport is correct. Surprisingly, the question was not raised when the passport was issued.
+
+Frederich Hayek described the rule of law as the state being bound by rules fixed and announced beforehand, so people can foresee how authorities will act in a particular situation and plan their affairs accordingly. Robert Higgs called the opposite condition “regime uncertainty”, where the government can alter the rules of the game at any point, even while being one of the players. India is a textbook case of regime uncertainty, and we all bear the cost. A business has to plan for the long term in advance. Setting up a factory requires months (along with years of paperwork), if the rules are written in pencil, to be rubbed off and rewritten, investors want a higher return or ‘risk premium ’.
+
+The complaint is not limited to foreign investors. Domestic investors and entrepreneurs too demand a higher return to account for the risk, build small, or not build things at all. We all pay the price: the poor in lack of jobs and fewer possibilities for a better future for their children, and the rich in expensive Scotch and most of their lives spent scheming to get their children out of the country.
+
+The solutions are not mysterious; laws must apply to the government too, and official assurances should bind the department, ministry, or the directorate by their words; costs should be imposed on agencies and officials that renege on their promises. In short, we need an accountable government bound by pre-set rules, and a legal system that holds it to its word. None of these cost the exchequer anything; the only requirement is that the mighty state submit to equality before the law.
+
+The Scotch dispute is a chance for the government to start. Release the containers, and admit that sovereign promises, made on behalf of the people of India, will be honoured and are not subject to reinterpretation. A government that wants to be trusted must show that it is trustworthy.
