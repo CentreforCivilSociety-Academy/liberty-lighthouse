@@ -19,7 +19,7 @@
           "value": "liberty-lighthouse.vercel.app"
         }
       ],
-      "destination": "https://www.libertylighthouse.in/:path",
+      "destination": "https://www.libertylighthouse.in/:path*",
       "permanent": true
     },
     {
