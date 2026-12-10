@@ -99,8 +99,8 @@ BM25 over the entire corpus. Returns ranked candidates. The LLM filters and deci
       "title": "Minimum Support Price (MSP)",
       "snippet": "MSP is the floor price at which the government commits to procure...",
       "citation": {
-        "canonical_url": "https://liberty-lighthouse.vercel.app/glossary/msp/",
-        "markdown_url": "https://liberty-lighthouse.vercel.app/glossary/msp.md",
+        "canonical_url": "https://www.libertylighthouse.in/glossary/msp/",
+        "markdown_url": "https://www.libertylighthouse.in/glossary/msp.md",
         "title": "Minimum Support Price (MSP)",
         "kind": "glossary",
         "last_modified": "2026-04-12"
@@ -117,7 +117,7 @@ Fetch the markdown for any page on the site. Validates the URL is on the lightho
 **Input:**
 
 ```json
-{ "url": "https://liberty-lighthouse.vercel.app/glossary/msp.md" }
+{ "url": "https://www.libertylighthouse.in/glossary/msp.md" }
 ```
 
 **Output:**
@@ -126,8 +126,8 @@ Fetch the markdown for any page on the site. Validates the URL is on the lightho
 {
   "markdown": "<full markdown including frontmatter>",
   "citation": {
-    "canonical_url": "https://liberty-lighthouse.vercel.app/glossary/msp/",
-    "markdown_url": "https://liberty-lighthouse.vercel.app/glossary/msp.md",
+    "canonical_url": "https://www.libertylighthouse.in/glossary/msp/",
+    "markdown_url": "https://www.libertylighthouse.in/glossary/msp.md",
     "title": "Minimum Support Price (MSP)",
     "kind": "glossary",
     "last_modified": "2026-04-12"

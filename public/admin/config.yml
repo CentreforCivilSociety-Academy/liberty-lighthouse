@@ -497,6 +497,12 @@ collections:
         required: false
         pattern: ['^\d{1,2}:\d{2}(:\d{2})?$', "Use MM:SS (e.g., 18:42) or H:MM:SS (e.g., 1:05:30) format."]
         hint: "How long is the video? Use MM:SS for videos under an hour (e.g., 18:42) or H:MM:SS for longer videos (e.g., 1:05:30)."
+      - label: "Upload Date"
+        name: "uploadDate"
+        widget: "string"
+        required: false
+        pattern: ['^\d{4}-\d{2}-\d{2}$', "Use YYYY-MM-DD (e.g., 2026-07-04)."]
+        hint: "The day the video went up on YouTube, as YYYY-MM-DD. Google needs this to show the video in search results."
       - label: "Speaker"
         name: "speaker"
         widget: "string"

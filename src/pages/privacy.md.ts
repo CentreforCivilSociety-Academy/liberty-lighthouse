@@ -74,7 +74,7 @@ What's stored when you submit a comment:
 - The submission timestamp and the page you commented on.
 - The GitHub Issue number created at submission time. The issue itself is automatically closed but remains in the repository's issue history as an audit record.
 
-What we do *not* store: your email, any tracking cookies, or any data shared with third parties. Your GitHub session token is held in your browser's \`sessionStorage\` only; it is cleared when you close the tab and is never sent anywhere except to \`github.com\` (during sign-in) and to \`liberty-lighthouse.vercel.app/api/comments/submit\` (during submission).
+What we do *not* store: your email, any tracking cookies, or any data shared with third parties. Your GitHub session token is held in your browser's \`sessionStorage\` only; it is cleared when you close the tab and is never sent anywhere except to \`github.com\` (during sign-in) and to \`www.libertylighthouse.in/api/comments/submit\` (during submission).
 
 Comments are reviewed by the Centre for Civil Society team before they appear on the site. We may approve, hide, or delete a comment at our discretion — for example, comments containing abuse, harassment, doxxing, or spam are deleted entirely.
 

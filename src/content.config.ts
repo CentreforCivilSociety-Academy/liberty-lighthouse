@@ -40,6 +40,11 @@ const videos = defineCollection({
     format: z.enum(["video", "short"]).default("video"),
     orientation: z.enum(["horizontal", "vertical"]).default("horizontal"),
     duration: z.string().optional(),
+    /** The day the video went up on YouTube (YYYY-MM-DD). Search engines need it. */
+    uploadDate: z
+      .union([z.string(), z.date()])
+      .transform((v) => (typeof v === 'string' ? v : v.toISOString().slice(0, 10)))
+      .optional(),
     order: z.number(),
     speaker: z.string().optional(),
     description: z.string(),

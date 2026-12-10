@@ -20,7 +20,7 @@ import {
 
 export type { CollectionSpec, ParsedEntry };
 
-const DEFAULT_SITE_URL = 'https://liberty-lighthouse.vercel.app';
+const DEFAULT_SITE_URL = 'https://www.libertylighthouse.in';
 
 interface ReaderOpts {
   /** Root directory containing topics/, faqs/, glossary/, etc. */

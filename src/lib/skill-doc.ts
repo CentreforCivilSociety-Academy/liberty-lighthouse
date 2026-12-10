@@ -5,7 +5,7 @@
 //
 // Inlined `abs()` (mirrors src/lib/agents-doc.ts) to keep this self-contained
 // for Vercel's function bundler — see that file for context.
-const SITE_URL = 'https://liberty-lighthouse.vercel.app';
+const SITE_URL = 'https://www.libertylighthouse.in';
 function abs(path: string): string {
   return new URL(path, SITE_URL).href;
 }

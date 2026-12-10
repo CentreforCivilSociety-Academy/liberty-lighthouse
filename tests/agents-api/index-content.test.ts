@@ -66,8 +66,8 @@ describe('buildLlmsTxt', () => {
     expect(txt).toContain('3 posts');
   });
 
-  it('uses absolute URLs (https://liberty-lighthouse.vercel.app)', () => {
+  it('uses absolute URLs (https://www.libertylighthouse.in)', () => {
     const txt = buildLlmsTxt(CORPUS);
-    expect(txt).toContain('https://liberty-lighthouse.vercel.app/');
+    expect(txt).toContain('https://www.libertylighthouse.in/');
   });
 });

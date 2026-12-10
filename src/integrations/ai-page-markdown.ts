@@ -101,7 +101,7 @@ export function aiPageMarkdown(): AstroIntegration {
         const header = [
           '<!--',
           '  Generated from /ai/ at build time. Source: src/pages/ai.astro.',
-          '  Canonical: https://liberty-lighthouse.vercel.app/ai/',
+          '  Canonical: https://www.libertylighthouse.in/ai/',
           '-->',
           '',
         ].join('\n');

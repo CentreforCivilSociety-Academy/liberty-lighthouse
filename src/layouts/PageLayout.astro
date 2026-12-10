@@ -8,12 +8,14 @@ interface Props {
   description?: string;
   ogImage?: string;
   canonicalUrl?: string;
+  /** Keeps the page out of search results (see BaseLayout). */
+  noindex?: boolean;
 }
 
-const { title, description, ogImage, canonicalUrl } = Astro.props;
+const { title, description, ogImage, canonicalUrl, noindex } = Astro.props;
 ---
 
-<BaseLayout title={title} description={description} ogImage={ogImage} canonicalUrl={canonicalUrl}>
+<BaseLayout title={title} description={description} ogImage={ogImage} canonicalUrl={canonicalUrl} noindex={noindex}>
   <Navbar />
   <main id="main-content">
     <slot />

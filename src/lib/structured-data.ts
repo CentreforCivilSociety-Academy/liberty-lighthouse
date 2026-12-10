@@ -131,3 +131,28 @@ function convertToISO8601Duration(duration: string): string {
   }
   return `PT${duration}S`;
 }
+
+// 8. Article schema (for a single FAQ answer page)
+export function buildArticleSchema(article: {
+  headline: string;
+  description: string;
+  url: string;
+  image: string;
+  author?: string;
+  dateModified?: string;
+}) {
+  const publisher = { '@id': 'https://ccs.in/#organization' };
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: article.headline,
+    description: article.description,
+    url: article.url,
+    mainEntityOfPage: article.url,
+    image: article.image,
+    inLanguage: 'en-IN',
+    author: article.author ? { '@type': 'Person', name: article.author } : publisher,
+    publisher,
+    ...(article.dateModified && { dateModified: article.dateModified }),
+  };
+}

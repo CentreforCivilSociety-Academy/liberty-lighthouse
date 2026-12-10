@@ -9,8 +9,8 @@ import Comments from '../../../../components/Comments.astro';
 import QuestionPager from '../../../../components/crosslinks/QuestionPager.astro';
 import { getCollection, render } from 'astro:content';
 import { getSlugFromId, getTopicBySlug, resolveRelatedFAQs, resolveRelatedVideos } from '../../../../lib/collections';
-import { buildFAQSchema, buildBreadcrumbSchema } from '../../../../lib/structured-data';
-import { stripMarkdown } from '../../../../lib/text';
+import { buildFAQSchema, buildBreadcrumbSchema, buildArticleSchema } from '../../../../lib/structured-data';
+import { stripMarkdown, makeExcerpt } from '../../../../lib/text';
 
 export async function getStaticPaths() {
   const faqs = await getCollection('faqs');
@@ -32,10 +32,15 @@ const relatedFAQs = await resolveRelatedFAQs(entry.data.relatedFAQs);
 const relatedVideos = await resolveRelatedVideos(entry.data.relatedVideos);
 
 const pageUrl = Astro.url.href;
+const answerText = stripMarkdown(entry.body || '');
+// The search-result snippet: the opening of the answer, cut at a word boundary
+// before 155 characters. Repeating the question here wasted the snippet.
+const description = makeExcerpt(answerText, `FAQ: ${entry.data.question}`, 155);
+const ogImage = entry.data.ogImage ?? `/og/faq/${topicSlug}/${getSlugFromId(entry.id)}.png`;
 // The answer must be the answer. This previously passed the question again,
 // so every FAQ was published to search engines as "the answer is the question".
 const faqSchema = buildFAQSchema([
-  { question: entry.data.question, answer: stripMarkdown(entry.body || '') },
+  { question: entry.data.question, answer: answerText },
 ]);
 const breadcrumbSchema = buildBreadcrumbSchema([
   { name: 'Topics', url: new URL('/', Astro.site).href },
@@ -43,12 +48,20 @@ const breadcrumbSchema = buildBreadcrumbSchema([
   { name: 'FAQ', url: new URL(`/topics/${topicSlug}/faq/`, Astro.site).href },
   { name: entry.data.question, url: pageUrl },
 ]);
+const articleSchema = buildArticleSchema({
+  headline: entry.data.question,
+  description,
+  url: pageUrl,
+  image: new URL(ogImage, Astro.site).href,
+  author: entry.data.author,
+  dateModified: entry.data.updatedAt,
+});
 ---
 
 <ProseLayout
   title={entry.data.question}
-  description={`FAQ: ${entry.data.question}`}
-  ogImage={entry.data.ogImage ?? `/og/faq/${topicSlug}/${getSlugFromId(entry.id)}.png`}
+  description={description}
+  ogImage={ogImage}
   breadcrumbs={[
     { label: 'Topics', href: '/' },
     { label: topic?.data.title || topicSlug!, href: `/topics/${topicSlug}/` },
@@ -58,6 +71,7 @@ const breadcrumbSchema = buildBreadcrumbSchema([
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
   <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
 
   <div class="mb-[var(--spacing-lg)]">
     <div class="flex items-center gap-[var(--spacing-sm)] mb-[var(--spacing-md)]">

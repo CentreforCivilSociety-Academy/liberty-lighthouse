@@ -25,12 +25,12 @@ The site exposes a markdown twin of every HTML page. Append `.md` to any URL.
 **Workflow for any question:**
 
 1. **Orient.** On the first turn of a conversation, fetch:
-   - `https://liberty-lighthouse.vercel.app/llms.txt` — curated index of topics and entry points.
-   - `https://liberty-lighthouse.vercel.app/AGENTS.md` — citation rules, URL conventions, frontmatter shape.
+   - `https://www.libertylighthouse.in/llms.txt` — curated index of topics and entry points.
+   - `https://www.libertylighthouse.in/AGENTS.md` — citation rules, URL conventions, frontmatter shape.
 
 2. **Pick a topic.** From `llms.txt`, identify the most relevant topic. Fetch its markdown index:
-   - `https://liberty-lighthouse.vercel.app/topics/agriculture.md`
-   - `https://liberty-lighthouse.vercel.app/topics/education.md`
+   - `https://www.libertylighthouse.in/topics/agriculture.md`
+   - `https://www.libertylighthouse.in/topics/education.md`
 
 3. **Descend.** From the topic page, follow links to:
    - The FAQ index: `/topics/<slug>/faq.md`
@@ -39,15 +39,15 @@ The site exposes a markdown twin of every HTML page. Append `.md` to any URL.
    - Or fetch one specific FAQ or video by appending its slug + `.md`.
 
 4. **For broad overviews,** fetch the topic's full dump in one shot:
-   - `https://liberty-lighthouse.vercel.app/topics/agriculture/llms-full.txt`
-   - `https://liberty-lighthouse.vercel.app/topics/education/llms-full.txt`
+   - `https://www.libertylighthouse.in/topics/agriculture/llms-full.txt`
+   - `https://www.libertylighthouse.in/topics/education/llms-full.txt`
 
 5. **For glossary terms,** fetch:
-   - `https://liberty-lighthouse.vercel.app/glossary.md` for the index.
-   - `https://liberty-lighthouse.vercel.app/glossary/<slug>.md` for a specific term (e.g. `msp`, `voucher-system`).
+   - `https://www.libertylighthouse.in/glossary.md` for the index.
+   - `https://www.libertylighthouse.in/glossary/<slug>.md` for a specific term (e.g. `msp`, `voucher-system`).
 
 6. **For everything at once** (corpus is small enough to fit a context window today):
-   - `https://liberty-lighthouse.vercel.app/llms-full.txt`
+   - `https://www.libertylighthouse.in/llms-full.txt`
 
 ## Frontmatter shape
 

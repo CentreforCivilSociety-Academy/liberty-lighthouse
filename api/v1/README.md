@@ -12,7 +12,7 @@ Vercel-native serverless functions exposing the Liberty Lighthouse corpus to AI 
 | GET | `/api/v1/glossary?filter=...` | list_glossary |
 | GET | `/api/v1/topics` | list_topics |
 
-Public. Anonymous. Returns JSON. CORS open. Citation contract per [/AGENTS.md](https://liberty-lighthouse.vercel.app/AGENTS.md).
+Public. Anonymous. Returns JSON. CORS open. Citation contract per [/AGENTS.md](https://www.libertylighthouse.in/AGENTS.md).
 
 ## First-deploy verification
 
@@ -56,7 +56,7 @@ Currently all endpoints are GET. When POST endpoints are added (e.g. for Phase 3
 ### Verifying the deployed endpoint
 
 ```bash
-npx @modelcontextprotocol/inspector https://liberty-lighthouse.vercel.app/api/v1/mcp
+npx @modelcontextprotocol/inspector https://www.libertylighthouse.in/api/v1/mcp
 ```
 
 The inspector will list 5 tools and let you invoke each. Smoke-test each one and confirm the JSON payloads match the `read_index` / `search` / etc. shapes documented in `docs/agents-api.md` §5.
@@ -70,7 +70,7 @@ The inspector will list 5 tools and let you invoke each. Smoke-test each one and
   "mcpServers": {
     "liberty-lighthouse": {
       "transport": "http",
-      "url": "https://liberty-lighthouse.vercel.app/api/v1/mcp"
+      "url": "https://www.libertylighthouse.in/api/v1/mcp"
     }
   }
 }
@@ -78,7 +78,7 @@ The inspector will list 5 tools and let you invoke each. Smoke-test each one and
 
 **Cursor / Cline / Continue:** consult the tool's docs for HTTP MCP transport configuration. Most accept the URL directly.
 
-**claude.com/connectors:** submit `https://liberty-lighthouse.vercel.app/api/v1/mcp` for one-click installation. Anonymous access (no auth header required).
+**claude.com/connectors:** submit `https://www.libertylighthouse.in/api/v1/mcp` for one-click installation. Anonymous access (no auth header required).
 
 ### Stdio variant
 
