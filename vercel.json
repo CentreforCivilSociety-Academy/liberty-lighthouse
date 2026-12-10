@@ -12,6 +12,17 @@
   ],
   "redirects": [
     {
+      "source": "/:path((?!api/|admin).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "liberty-lighthouse.vercel.app"
+        }
+      ],
+      "destination": "https://www.libertylighthouse.in/:path",
+      "permanent": true
+    },
+    {
       "source": "/topics/agriculture/faq/are-input-subsidies-for-fertiliser-power-and-water-a-safety/",
       "destination": "/topics/agriculture/faq/are-input-subsidies-for-fertiliser-power-and-water-a-safety-net-or-a-trap/",
       "permanent": true

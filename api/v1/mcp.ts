@@ -29,9 +29,9 @@ const FRIENDLY_GET_BODY = JSON.stringify({
     message:
       'This is a Streamable HTTP MCP endpoint, not a browsable URL. ' +
       'Connect with an MCP client. To explore: ' +
-      'npx @modelcontextprotocol/inspector https://liberty-lighthouse.vercel.app/api/v1/mcp',
+      'npx @modelcontextprotocol/inspector https://www.libertylighthouse.in/api/v1/mcp',
     details: {
-      docs: 'https://liberty-lighthouse.vercel.app/api/v1/README.md',
+      docs: 'https://www.libertylighthouse.in/api/v1/README.md',
     },
   },
 });

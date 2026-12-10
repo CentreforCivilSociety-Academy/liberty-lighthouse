@@ -12,7 +12,7 @@
 // crossing the src/lib/ boundary that Vercel's cloud builder mishandles
 // (it drops .js extensions during TS compilation, breaking Node ESM
 // at runtime). See src/lib/agents-doc.ts for the same workaround.
-const SITE_URL = 'https://liberty-lighthouse.vercel.app';
+const SITE_URL = 'https://www.libertylighthouse.in';
 function abs(path: string): string {
   return new URL(path, SITE_URL).href;
 }

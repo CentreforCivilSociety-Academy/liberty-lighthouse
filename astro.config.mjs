@@ -14,7 +14,7 @@ import rehypeTableResponsive from './src/lib/rehype-table-responsive.ts';
 import rehypeImageResponsive from './src/lib/rehype-image-responsive.ts';
 import { aiPageMarkdown } from './src/integrations/ai-page-markdown.ts';
 
-const siteUrl = 'https://liberty-lighthouse.vercel.app';
+const siteUrl = 'https://www.libertylighthouse.in';
 const siteHostname = new URL(siteUrl).hostname;
 
 // Read glossary entries directly from the filesystem so the rehype plugin
@@ -74,7 +74,9 @@ export default defineConfig({
       // (paired with robots.txt Disallow rules in src/pages/robots.txt.ts).
       // /tools/ holds staff utilities (the OG card maker). Excluded here and
       // disallowed in robots.txt; the pages also carry a noindex meta tag.
-      filter: (page) => !page.includes('/external/') && !page.includes('/tools/'),
+      // /search/ is an empty box until someone types; it carries noindex too.
+      filter: (page) =>
+        !page.includes('/external/') && !page.includes('/tools/') && !page.endsWith('/search/'),
     }),
     aiPageMarkdown(),
   ],

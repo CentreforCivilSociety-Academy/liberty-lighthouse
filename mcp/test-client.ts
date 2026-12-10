@@ -28,7 +28,7 @@ function header(title: string): string {
 }
 
 async function main() {
-  const baseUrl = process.env.LIGHTHOUSE_BASE_URL ?? 'https://liberty-lighthouse.vercel.app';
+  const baseUrl = process.env.LIGHTHOUSE_BASE_URL ?? 'https://www.libertylighthouse.in';
   // eslint-disable-next-line no-console
   console.log(`testing MCP server against base=${baseUrl}`);
 
