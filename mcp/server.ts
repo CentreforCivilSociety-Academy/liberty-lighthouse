@@ -14,7 +14,7 @@
  *     "command": "npx",
  *     "args": ["-y", "tsx", "/absolute/path/to/mcp/server.ts"],
  *     "env": {
- *       "LIGHTHOUSE_BASE_URL": "https://liberty-lighthouse.vercel.app"
+ *       "LIGHTHOUSE_BASE_URL": "https://www.libertylighthouse.in"
  *     }
  *   }
  *
@@ -25,7 +25,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
 
-const BASE_URL = (process.env.LIGHTHOUSE_BASE_URL || 'https://liberty-lighthouse.vercel.app').replace(/\/$/, '');
+const BASE_URL = (process.env.LIGHTHOUSE_BASE_URL || 'https://www.libertylighthouse.in').replace(/\/$/, '');
 const USER_AGENT = 'liberty-lighthouse-mcp/0.1.0';
 
 async function fetchText(path: string): Promise<string> {
@@ -81,7 +81,7 @@ server.registerTool(
     inputSchema: {
       url: z
         .string()
-        .describe('Absolute or path-relative URL on liberty-lighthouse.vercel.app. Append .md for markdown siblings.'),
+        .describe('Absolute or path-relative URL on www.libertylighthouse.in. Append .md for markdown siblings.'),
     },
   },
   async ({ url }) => {

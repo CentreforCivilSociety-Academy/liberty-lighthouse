@@ -1,6 +1,6 @@
 # Liberty Lighthouse — Claude Skill
 
-This is a Claude Skill that lets Claude navigate the [Liberty Lighthouse](https://liberty-lighthouse.vercel.app) corpus — a public-education site on Indian classical-liberal policy published by the Centre for Civil Society.
+This is a Claude Skill that lets Claude navigate the [Liberty Lighthouse](https://www.libertylighthouse.in) corpus — a public-education site on Indian classical-liberal policy published by the Centre for Civil Society.
 
 ## Install
 
@@ -28,7 +28,7 @@ This is a Karpathy-style "exploration over retrieval" pattern: no pre-bundled kn
 
 The corpus updates on every Vercel deploy. The skill picks up new content the next time it fetches a URL — no skill republish required.
 
-If the URL conventions change (very unlikely; documented in [/AGENTS.md](https://liberty-lighthouse.vercel.app/AGENTS.md)), update `SKILL.md` accordingly.
+If the URL conventions change (very unlikely; documented in [/AGENTS.md](https://www.libertylighthouse.in/AGENTS.md)), update `SKILL.md` accordingly.
 
 ## Source
 

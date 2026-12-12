@@ -2,7 +2,7 @@ import matter from 'gray-matter';
 import type { CollectionEntry } from 'astro:content';
 import { getSlugFromId } from './collections.js';
 
-export const SITE_URL = 'https://liberty-lighthouse.vercel.app';
+export const SITE_URL = 'https://www.libertylighthouse.in';
 
 export function abs(path: string): string {
   return new URL(path, SITE_URL).href;

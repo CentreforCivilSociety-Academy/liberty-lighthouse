@@ -4,6 +4,7 @@ import TopicHeader from '../../../../components/topic/TopicHeader.astro';
 import ResourceTabs from '../../../../components/topic/ResourceTabs.astro';
 import FAQList from '../../../../components/faq/FAQList.astro';
 import { getAllTopics, getFaqsByTopic, getTopicResourceCounts } from '../../../../lib/collections';
+import { makeExcerpt } from '../../../../lib/text';
 import { buildBreadcrumbSchema } from '../../../../lib/structured-data';
 
 export async function getStaticPaths() {
@@ -26,7 +27,7 @@ const breadcrumbSchema = buildBreadcrumbSchema([
 ]);
 ---
 
-<PageLayout title={`FAQ — ${topicData.title}`} description={`Frequently asked questions about ${topicData.title.toLowerCase()} policy in India.`}>
+<PageLayout title={`FAQ — ${topicData.title}`} description={makeExcerpt(`Questions and answers about ${topicData.title}. ${topicData.description}`, '', 155)}>
   <div class="max-w-[var(--content-max-width)] mx-auto px-[var(--spacing-lg)] py-[var(--spacing-2xl)]">
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
     <TopicHeader title={topicData.title} description={topicData.description} slug={topicSlug!} />

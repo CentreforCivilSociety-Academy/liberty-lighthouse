@@ -103,7 +103,7 @@ async function summariseOne(
     headers: {
       Authorization: `Bearer ${apiKey}`,
       'Content-Type': 'application/json',
-      'HTTP-Referer': 'https://liberty-lighthouse.vercel.app',
+      'HTTP-Referer': 'https://www.libertylighthouse.in',
       'X-Title': 'Liberty Lighthouse summarizer',
     },
     body: JSON.stringify({

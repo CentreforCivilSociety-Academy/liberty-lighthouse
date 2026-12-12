@@ -40,6 +40,7 @@ const videoSchema = buildVideoSchema({
   description: entry.data.description || '',
   youtubeId: entry.data.youtubeId,
   duration: entry.data.duration,
+  uploadDate: entry.data.uploadDate,
 });
 const breadcrumbSchema = buildBreadcrumbSchema([
   { name: 'Topics', url: new URL('/', Astro.site).href },

@@ -234,7 +234,7 @@ async function synthesise(
     headers: {
       Authorization: `Bearer ${apiKey}`,
       'Content-Type': 'application/json',
-      'HTTP-Referer': 'https://liberty-lighthouse.vercel.app',
+      'HTTP-Referer': 'https://www.libertylighthouse.in',
       'X-Title': 'Liberty Lighthouse wiki-regen',
     },
     body: JSON.stringify({
