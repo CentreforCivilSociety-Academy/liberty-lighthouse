@@ -55,11 +55,17 @@ export const GET: APIRoute = async ({ site }) => {
     'YandexBot',
     'Applebot',
   ];
+  //
+  // A crawler obeys only the most specific group that names it, so these bots
+  // skip the `*` group above entirely. One group for all of them, repeating
+  // the `*` rules, keeps /tools/ and the manifest out for them too.
   for (const ua of SEARCH_ENGINE_BOTS) {
     lines.push(`User-agent: ${ua}`);
-    lines.push('Disallow: /external/');
-    lines.push('');
   }
+  lines.push('Disallow: /tools/');
+  lines.push('Disallow: /og-manifest.json');
+  lines.push('Disallow: /external/');
+  lines.push('');
 
   lines.push(`Sitemap: ${new URL('/sitemap-index.xml', site).href}`);
   lines.push('');

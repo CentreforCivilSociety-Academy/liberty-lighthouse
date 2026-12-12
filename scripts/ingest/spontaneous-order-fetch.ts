@@ -47,7 +47,7 @@ interface IncomingPost {
 }
 
 const USER_AGENT =
-  'liberty-lighthouse-fetcher/1.0 (+https://liberty-lighthouse.vercel.app)';
+  'liberty-lighthouse-fetcher/1.0 (+https://www.libertylighthouse.in)';
 
 interface ArchiveItem {
   // The fields we actually rely on. Substack returns more; we only read what

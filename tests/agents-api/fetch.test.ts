@@ -4,8 +4,8 @@ import { AgentError } from '../../src/lib/agents-api/errors';
 
 const SAMPLE_MD = `---
 title: "MSP definition"
-canonical_url: "https://liberty-lighthouse.vercel.app/glossary/msp/"
-markdown_url: "https://liberty-lighthouse.vercel.app/glossary/msp.md"
+canonical_url: "https://www.libertylighthouse.in/glossary/msp/"
+markdown_url: "https://www.libertylighthouse.in/glossary/msp.md"
 last_modified: "2026-04-12"
 ---
 
@@ -30,11 +30,11 @@ describe('handleFetch', () => {
 
   it('returns markdown + citation for an on-site URL', async () => {
     const payload = await handleFetch({
-      url: 'https://liberty-lighthouse.vercel.app/glossary/msp.md',
+      url: 'https://www.libertylighthouse.in/glossary/msp.md',
     });
     expect(payload.markdown).toBe(SAMPLE_MD);
     expect(payload.citation.canonical_url).toBe(
-      'https://liberty-lighthouse.vercel.app/glossary/msp/',
+      'https://www.libertylighthouse.in/glossary/msp/',
     );
     expect(payload.citation.title).toBe('MSP definition');
     expect(payload.citation.last_modified).toBe('2026-04-12');
@@ -56,7 +56,7 @@ describe('handleFetch', () => {
       vi.fn(async () => new Response('not found', { status: 404 })),
     );
     await expect(
-      handleFetch({ url: 'https://liberty-lighthouse.vercel.app/missing.md' }),
+      handleFetch({ url: 'https://www.libertylighthouse.in/missing.md' }),
     ).rejects.toMatchObject({ code: 'NOT_FOUND' });
   });
 
@@ -66,7 +66,7 @@ describe('handleFetch', () => {
       vi.fn(async () => new Response('boom', { status: 500 })),
     );
     await expect(
-      handleFetch({ url: 'https://liberty-lighthouse.vercel.app/glossary/msp.md' }),
+      handleFetch({ url: 'https://www.libertylighthouse.in/glossary/msp.md' }),
     ).rejects.toMatchObject({ code: 'UPSTREAM_ERROR' });
   });
 
@@ -76,7 +76,7 @@ describe('handleFetch', () => {
       vi.fn(async () => new Response('no frontmatter at all', { status: 200 })),
     );
     await expect(
-      handleFetch({ url: 'https://liberty-lighthouse.vercel.app/glossary/msp.md' }),
+      handleFetch({ url: 'https://www.libertylighthouse.in/glossary/msp.md' }),
     ).rejects.toMatchObject({ code: 'UPSTREAM_ERROR' });
   });
 

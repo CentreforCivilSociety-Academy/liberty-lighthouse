@@ -9,7 +9,7 @@ interface Props {
 }
 
 const {
-  title,
+  title: rawTitle,
   description = 'A resource for understanding Indian policy through FAQs, videos and syllabuses.',
   ogImage = '/og/page/home.png',
   canonicalUrl,
@@ -17,7 +17,22 @@ const {
 } = Astro.props;
 
 const siteTitle = 'Liberty Lighthouse';
-const fullTitle = title === siteTitle ? title : `${title} — ${siteTitle}`;
+// Some CMS questions begin with a stray space or line break.
+const title = rawTitle.trim();
+// Pages that already name the site keep their title as written. Otherwise the
+// site name is appended, unless that would push the title past what a search
+// result shows (about 65 characters): a long question reads better whole than
+// cut off before its last words. Search engines show the site name anyway,
+// from the WebSite markup below.
+const TITLE_MAX = 65;
+const suffixed = `${title} — ${siteTitle}`;
+const fullTitle = title.includes(siteTitle)
+  ? title
+  : suffixed.length <= TITLE_MAX
+    ? suffixed
+    : title;
+const siteDescription =
+  'Questions and answers on Indian policy, with FAQs, videos and syllabuses. A project of the Centre for Civil Society.';
 const canonical = canonicalUrl || Astro.url.href;
 
 // Derive the .md sibling URL for agent discoverability.
@@ -149,17 +164,20 @@ const designSystemCSS = `
     <script type="application/ld+json" set:html={JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'Organization',
+      '@id': 'https://ccs.in/#organization',
       name: 'Centre for Civil Society',
       url: 'https://ccs.in',
-      logo: new URL('/favicon.svg', Astro.site).href,
+      logo: new URL('/images/logos/ccs.png', Astro.site).href,
     })} />
     <script type="application/ld+json" set:html={JSON.stringify({
       '@context': 'https://schema.org',
       '@type': 'WebSite',
+      '@id': new URL('/#website', Astro.site).href,
       name: siteTitle,
       url: Astro.site?.href,
-      description: description,
-      publisher: { '@type': 'Organization', name: 'Centre for Civil Society' },
+      description: siteDescription,
+      inLanguage: 'en-IN',
+      publisher: { '@id': 'https://ccs.in/#organization' },
       potentialAction: {
         '@type': 'SearchAction',
         target: new URL('/search/?q={search_term_string}', Astro.site).href,

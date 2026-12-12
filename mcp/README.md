@@ -40,7 +40,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS)
       "command": "npx",
       "args": ["-y", "tsx", "/absolute/path/to/this/repo/mcp/server.ts"],
       "env": {
-        "LIGHTHOUSE_BASE_URL": "https://liberty-lighthouse.vercel.app"
+        "LIGHTHOUSE_BASE_URL": "https://www.libertylighthouse.in"
       }
     }
   }

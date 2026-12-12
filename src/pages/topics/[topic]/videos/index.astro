@@ -4,11 +4,18 @@ import TopicHeader from '../../../../components/topic/TopicHeader.astro';
 import ResourceTabs from '../../../../components/topic/ResourceTabs.astro';
 import VideoCard from '../../../../components/video/VideoCard.astro';
 import { getAllTopics, getVideosByTopic, getTopicResourceCounts } from '../../../../lib/collections';
+import { makeExcerpt } from '../../../../lib/text';
 import { buildBreadcrumbSchema } from '../../../../lib/structured-data';
 
 export async function getStaticPaths() {
   const topics = await getAllTopics();
-  return topics.map((t) => ({
+  // No page for a topic without videos: it would only say "No videos available
+  // yet", and the topic's tabs already hide the link. It appears with the first video.
+  const withVideos = [];
+  for (const t of topics) {
+    if ((await getVideosByTopic(t.data.slug)).length > 0) withVideos.push(t);
+  }
+  return withVideos.map((t) => ({
     params: { topic: t.data.slug },
     props: { topicData: t.data },
   }));
@@ -26,7 +33,7 @@ const breadcrumbSchema = buildBreadcrumbSchema([
 ]);
 ---
 
-<PageLayout title={`Videos — ${topicData.title}`} description={`Video curriculum on ${topicData.title.toLowerCase()} policy in India.`}>
+<PageLayout title={`Videos — ${topicData.title}`} description={makeExcerpt(`Videos about ${topicData.title} from the Centre for Civil Society. ${topicData.description}`, '', 155)}>
   <div class="max-w-[var(--content-max-width)] mx-auto px-[var(--spacing-lg)] py-[var(--spacing-2xl)]">
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
     <TopicHeader title={topicData.title} description={topicData.description} slug={topicSlug!} />

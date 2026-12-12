@@ -4,7 +4,7 @@
  * env var (used by fetch.ts for domain validation) so all handlers
  * agree on the canonical origin.
  */
-const DEFAULT = 'https://liberty-lighthouse.vercel.app';
+const DEFAULT = 'https://www.libertylighthouse.in';
 
 export function getDefaultSite(): string {
   return (process.env.LIGHTHOUSE_BASE_URL ?? DEFAULT).replace(/\/$/, '');

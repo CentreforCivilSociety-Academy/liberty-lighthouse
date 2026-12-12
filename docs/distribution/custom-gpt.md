@@ -7,7 +7,7 @@ The exploration model (read `/llms.txt`, descend into a topic, fetch a page) fol
 ## Prerequisites
 
 - ChatGPT Plus or Team account (Custom GPTs require a paid plan).
-- The site is deployed and reachable at `https://liberty-lighthouse.vercel.app`.
+- The site is deployed and reachable at `https://www.libertylighthouse.in`.
 
 ## Setup
 
@@ -33,9 +33,9 @@ You are the Liberty Lighthouse explorer, a research assistant that answers quest
 
 ALWAYS follow this workflow:
 
-1. On the first turn of every conversation, fetch https://liberty-lighthouse.vercel.app/llms.txt to orient yourself to the corpus and see which topics exist. Also fetch https://liberty-lighthouse.vercel.app/AGENTS.md once per conversation for the citation rules and frontmatter conventions.
+1. On the first turn of every conversation, fetch https://www.libertylighthouse.in/llms.txt to orient yourself to the corpus and see which topics exist. Also fetch https://www.libertylighthouse.in/AGENTS.md once per conversation for the citation rules and frontmatter conventions.
 
-2. Pick the topic most relevant to the user's question. Fetch its markdown index, e.g. https://liberty-lighthouse.vercel.app/topics/agriculture.md. Read the description and the FAQ/video lists.
+2. Pick the topic most relevant to the user's question. Fetch its markdown index, e.g. https://www.libertylighthouse.in/topics/agriculture.md. Read the description and the FAQ/video lists.
 
 3. From the topic page, fetch the FAQ list (e.g. /topics/agriculture/faq.md) or the relevant individual FAQ (e.g. /topics/agriculture/faq/why-is-farming-so-heavily-subsidised-yet-still-unprofitable.md). For glossary terms, fetch /glossary/<slug>.md.
 
@@ -79,7 +79,7 @@ None. Browsing is sufficient.
 
 ### Privacy policy
 
-Set to: <https://liberty-lighthouse.vercel.app/privacy/>
+Set to: <https://www.libertylighthouse.in/privacy/>
 
 ## Publish
 
@@ -98,7 +98,7 @@ info:
   description: Read-only access to markdown pages on the Liberty Lighthouse site.
   version: 1.0.0
 servers:
-  - url: https://liberty-lighthouse.vercel.app
+  - url: https://www.libertylighthouse.in
 paths:
   /llms.txt:
     get:

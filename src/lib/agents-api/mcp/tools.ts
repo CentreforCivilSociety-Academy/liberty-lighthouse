@@ -106,7 +106,7 @@ export const MCP_TOOLS: McpToolDef[] = [
       url: z
         .string()
         .describe(
-          'Absolute URL on liberty-lighthouse.vercel.app (or localhost in dev). Append .md to any HTML URL for the markdown sibling.',
+          'Absolute URL on www.libertylighthouse.in (or localhost in dev). Append .md to any HTML URL for the markdown sibling.',
         ),
     },
     callback: async (args) => {
